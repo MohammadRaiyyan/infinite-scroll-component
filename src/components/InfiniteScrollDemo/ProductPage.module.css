@@ -1,0 +1,57 @@
+.container {
+  height: 400px;
+  width: 50rem;
+  overflow: auto;
+  background-color: var(--secondary-surface-color);
+  box-sizing: border-box;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.productCard {
+  padding: 16px;
+  background: var(--primary-surface-color);
+  color: #fff;
+  border-radius: 8px;
+  height: 100px;
+  min-width: 132px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.endMessage {
+  text-align: center;
+  padding: 10px;
+}
+
+.skeleton {
+  padding: 16px;
+  background: var(--primary-surface-color);
+  color: #fff;
+  border-radius: 8px;
+  height: 100px;
+  min-width: 132px;
+  animation: pulse 1.5s infinite;
+}
+.skeletonGrid {
+  margin-top: 16px;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 1;
+  }
+}
